@@ -1,0 +1,16 @@
+{
+  "name": "crm-leads-backend",
+  "version": "1.0.0",
+  "description": "Backend del panel de leads: API + webhook para recibir leads de Meta vía Make.com",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
